@@ -1,5 +1,5 @@
 ## Code Documentation:
-#### [Javadocs](http://csweb01.csueastbay.edu/~gv9795/cs_401/Javadoc/)
+[Javadocs](http://csweb01.csueastbay.edu/~gv9795/cs_401/Javadoc/)
 
 ## Scrum Project Docs
 [Mock Scrum](https://www.youtube.com/watch?v=WyKfh2TNXeQ)
