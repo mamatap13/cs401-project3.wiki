@@ -4,12 +4,12 @@
 
 **Work Instance 1-X:** Show screenshots of using the application COMPLETELY. You will also with Database Instance 1 below show the input and output before a database entry is created and how it effects the application GUI.
 ![](https://github.com/mamatap13/cs401-project3/blob/master/ss1.png)
+![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionsLoginPage.jfif)
+![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionsNewUserPage.jfif)
 ![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionDiscussionsPage.jfif)
 ![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionPostPage.jfif)
 ![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionPostReplyPage.jfif)
 ![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionSettingsPage.jfif)
-![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionsLoginPage.jfif)
-![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionsNewUserPage.jfif)
 ![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionsVaccineEntryPage.jfif)
 ![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionsVaccineInfoPage.jfif)
 ![](https://github.com/mamatap13/cs401-project3/blob/master/VaxDiscussionFirebase.jfif)
